@@ -1,0 +1,408 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		190850FE274AE71000244A07 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 190850FD274AE71000244A07 /* main.swift */; };
+		19085106274AE72B00244A07 /* ArgumentParser in Frameworks */ = {isa = PBXBuildFile; productRef = 19085105274AE72B00244A07 /* ArgumentParser */; };
+		19CF4503274B5437008E0FBE /* Move.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1973879B274B53F9009EEE0D /* Move.swift */; };
+		19CF4505274B543A008E0FBE /* Remove.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1973879D274B53F9009EEE0D /* Remove.swift */; };
+		19CF4506274B543D008E0FBE /* Split.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1973879E274B53F9009EEE0D /* Split.swift */; };
+		19CF4507274B5440008E0FBE /* Update.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1973879F274B53F9009EEE0D /* Update.swift */; };
+		19CF4508274B5445008E0FBE /* Replay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 197387A0274B53F9009EEE0D /* Replay.swift */; };
+		19CF4509274B5447008E0FBE /* Commit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 197387A1274B53F9009EEE0D /* Commit.swift */; };
+		19CF450A274B544B008E0FBE /* Reset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 197387A2274B53F9009EEE0D /* Reset.swift */; };
+		19CF450B274B544E008E0FBE /* New.swift in Sources */ = {isa = PBXBuildFile; fileRef = 197387A3274B53F9009EEE0D /* New.swift */; };
+		19CF450C274B5450008E0FBE /* Save.swift in Sources */ = {isa = PBXBuildFile; fileRef = 197387A4274B53F9009EEE0D /* Save.swift */; };
+		19CF450D274B5453008E0FBE /* List.swift in Sources */ = {isa = PBXBuildFile; fileRef = 197387A5274B53F9009EEE0D /* List.swift */; };
+		19CF450E274B5455008E0FBE /* Delete.swift in Sources */ = {isa = PBXBuildFile; fileRef = 197387A6274B53F9009EEE0D /* Delete.swift */; };
+		19CF4510274B59DA008E0FBE /* Titles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19CF450F274B59DA008E0FBE /* Titles.swift */; };
+		19CF4515274B787E008E0FBE /* git-atomic-staging-operation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19CF4514274B787E008E0FBE /* git-atomic-staging-operation.swift */; };
+		19CF4517274B7886008E0FBE /* git-ancestor-branches.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19CF4516274B7886008E0FBE /* git-ancestor-branches.swift */; };
+		19CF4519274B78AB008E0FBE /* git-child-branches.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19CF4518274B78AB008E0FBE /* git-child-branches.swift */; };
+		19CF451B274B7921008E0FBE /* git-call.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19CF451A274B7921008E0FBE /* git-call.swift */; };
+		19CF451D274C4FCC008E0FBE /* git-current-branch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19CF451C274C4FCC008E0FBE /* git-current-branch.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		190850F8274AE71000244A07 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		190850FA274AE71000244A07 /* git-stack */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "git-stack"; sourceTree = BUILT_PRODUCTS_DIR; };
+		190850FD274AE71000244A07 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		1973879B274B53F9009EEE0D /* Move.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Move.swift; sourceTree = "<group>"; };
+		1973879D274B53F9009EEE0D /* Remove.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Remove.swift; sourceTree = "<group>"; };
+		1973879E274B53F9009EEE0D /* Split.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Split.swift; sourceTree = "<group>"; };
+		1973879F274B53F9009EEE0D /* Update.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Update.swift; sourceTree = "<group>"; };
+		197387A0274B53F9009EEE0D /* Replay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Replay.swift; sourceTree = "<group>"; };
+		197387A1274B53F9009EEE0D /* Commit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Commit.swift; sourceTree = "<group>"; };
+		197387A2274B53F9009EEE0D /* Reset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reset.swift; sourceTree = "<group>"; };
+		197387A3274B53F9009EEE0D /* New.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = New.swift; sourceTree = "<group>"; };
+		197387A4274B53F9009EEE0D /* Save.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Save.swift; sourceTree = "<group>"; };
+		197387A5274B53F9009EEE0D /* List.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = List.swift; sourceTree = "<group>"; };
+		197387A6274B53F9009EEE0D /* Delete.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Delete.swift; sourceTree = "<group>"; };
+		19CF450F274B59DA008E0FBE /* Titles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Titles.swift; sourceTree = "<group>"; };
+		19CF4514274B787E008E0FBE /* git-atomic-staging-operation.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "git-atomic-staging-operation.swift"; sourceTree = "<group>"; };
+		19CF4516274B7886008E0FBE /* git-ancestor-branches.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "git-ancestor-branches.swift"; sourceTree = "<group>"; };
+		19CF4518274B78AB008E0FBE /* git-child-branches.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "git-child-branches.swift"; sourceTree = "<group>"; };
+		19CF451A274B7921008E0FBE /* git-call.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "git-call.swift"; sourceTree = "<group>"; };
+		19CF451C274C4FCC008E0FBE /* git-current-branch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "git-current-branch.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		190850F7274AE71000244A07 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				19085106274AE72B00244A07 /* ArgumentParser in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		190850F1274AE71000244A07 = {
+			isa = PBXGroup;
+			children = (
+				190850FC274AE71000244A07 /* git-stack */,
+				190850FB274AE71000244A07 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		190850FB274AE71000244A07 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				190850FA274AE71000244A07 /* git-stack */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		190850FC274AE71000244A07 /* git-stack */ = {
+			isa = PBXGroup;
+			children = (
+				190850FD274AE71000244A07 /* main.swift */,
+				19CF4513274B787E008E0FBE /* internal */,
+				1973879A274B53F9009EEE0D /* subcommands */,
+			);
+			path = "git-stack";
+			sourceTree = "<group>";
+		};
+		1973879A274B53F9009EEE0D /* subcommands */ = {
+			isa = PBXGroup;
+			children = (
+				197387A5274B53F9009EEE0D /* List.swift */,
+				197387A1274B53F9009EEE0D /* Commit.swift */,
+				197387A6274B53F9009EEE0D /* Delete.swift */,
+				1973879B274B53F9009EEE0D /* Move.swift */,
+				197387A3274B53F9009EEE0D /* New.swift */,
+				1973879D274B53F9009EEE0D /* Remove.swift */,
+				197387A2274B53F9009EEE0D /* Reset.swift */,
+				197387A4274B53F9009EEE0D /* Save.swift */,
+				1973879E274B53F9009EEE0D /* Split.swift */,
+				197387A0274B53F9009EEE0D /* Replay.swift */,
+				1973879F274B53F9009EEE0D /* Update.swift */,
+				19CF450F274B59DA008E0FBE /* Titles.swift */,
+			);
+			path = subcommands;
+			sourceTree = "<group>";
+		};
+		19CF4513274B787E008E0FBE /* internal */ = {
+			isa = PBXGroup;
+			children = (
+				19CF4514274B787E008E0FBE /* git-atomic-staging-operation.swift */,
+				19CF451A274B7921008E0FBE /* git-call.swift */,
+				19CF4518274B78AB008E0FBE /* git-child-branches.swift */,
+				19CF4516274B7886008E0FBE /* git-ancestor-branches.swift */,
+				19CF451C274C4FCC008E0FBE /* git-current-branch.swift */,
+			);
+			path = internal;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		190850F9274AE71000244A07 /* git-stack */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 19085101274AE71000244A07 /* Build configuration list for PBXNativeTarget "git-stack" */;
+			buildPhases = (
+				190850F6274AE71000244A07 /* Sources */,
+				190850F7274AE71000244A07 /* Frameworks */,
+				190850F8274AE71000244A07 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "git-stack";
+			packageProductDependencies = (
+				19085105274AE72B00244A07 /* ArgumentParser */,
+			);
+			productName = "git-stack";
+			productReference = 190850FA274AE71000244A07 /* git-stack */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		190850F2274AE71000244A07 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1320;
+				LastUpgradeCheck = 1320;
+				TargetAttributes = {
+					190850F9274AE71000244A07 = {
+						CreatedOnToolsVersion = 13.2;
+					};
+				};
+			};
+			buildConfigurationList = 190850F5274AE71000244A07 /* Build configuration list for PBXProject "git-stack" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 190850F1274AE71000244A07;
+			packageReferences = (
+				19085104274AE72B00244A07 /* XCRemoteSwiftPackageReference "swift-argument-parser" */,
+			);
+			productRefGroup = 190850FB274AE71000244A07 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				190850F9274AE71000244A07 /* git-stack */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		190850F6274AE71000244A07 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				19CF4515274B787E008E0FBE /* git-atomic-staging-operation.swift in Sources */,
+				19CF4506274B543D008E0FBE /* Split.swift in Sources */,
+				190850FE274AE71000244A07 /* main.swift in Sources */,
+				19CF4503274B5437008E0FBE /* Move.swift in Sources */,
+				19CF451B274B7921008E0FBE /* git-call.swift in Sources */,
+				19CF4507274B5440008E0FBE /* Update.swift in Sources */,
+				19CF4517274B7886008E0FBE /* git-ancestor-branches.swift in Sources */,
+				19CF4510274B59DA008E0FBE /* Titles.swift in Sources */,
+				19CF4519274B78AB008E0FBE /* git-child-branches.swift in Sources */,
+				19CF4509274B5447008E0FBE /* Commit.swift in Sources */,
+				19CF4505274B543A008E0FBE /* Remove.swift in Sources */,
+				19CF4508274B5445008E0FBE /* Replay.swift in Sources */,
+				19CF451D274C4FCC008E0FBE /* git-current-branch.swift in Sources */,
+				19CF450A274B544B008E0FBE /* Reset.swift in Sources */,
+				19CF450B274B544E008E0FBE /* New.swift in Sources */,
+				19CF450C274B5450008E0FBE /* Save.swift in Sources */,
+				19CF450D274B5453008E0FBE /* List.swift in Sources */,
+				19CF450E274B5455008E0FBE /* Delete.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		190850FF274AE71000244A07 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		19085100274AE71000244A07 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		19085102274AE71000244A07 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 37EUQ42C7J;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				INSTALL_PATH = "\"$HOME/.usr/bin\"";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		19085103274AE71000244A07 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 37EUQ42C7J;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				INSTALL_PATH = "\"$HOME/.usr/bin\"";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		190850F5274AE71000244A07 /* Build configuration list for PBXProject "git-stack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				190850FF274AE71000244A07 /* Debug */,
+				19085100274AE71000244A07 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		19085101274AE71000244A07 /* Build configuration list for PBXNativeTarget "git-stack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				19085102274AE71000244A07 /* Debug */,
+				19085103274AE71000244A07 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		19085104274AE72B00244A07 /* XCRemoteSwiftPackageReference "swift-argument-parser" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-argument-parser.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		19085105274AE72B00244A07 /* ArgumentParser */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 19085104274AE72B00244A07 /* XCRemoteSwiftPackageReference "swift-argument-parser" */;
+			productName = ArgumentParser;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 190850F2274AE71000244A07 /* Project object */;
+}
